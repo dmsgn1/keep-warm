@@ -1,0 +1,11 @@
+{
+  "name": "keep-warm",
+  "owner": { "name": "keep-warm maintainers" },
+  "plugins": [
+    {
+      "name": "keep-warm",
+      "source": "./",
+      "description": "Keeps an idle Claude Code session's prompt cache warm with one small turn about every 50 minutes."
+    }
+  ]
+}

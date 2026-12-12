@@ -1,0 +1,6 @@
+{
+  "name": "keep-warm",
+  "version": "0.1.0",
+  "description": "Keeps an idle session's one-hour prompt cache warm: a background Stop hook wakes the session about every 50 minutes for a one-dot reply, for up to 24 hours after your last real turn.",
+  "keywords": ["prompt-cache", "hooks", "idle", "cost"]
+}

@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/keep-warm.mjs\"",
+            "asyncRewake": true,
+            "timeout": 3300
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/keep-warm.mjs\" session-start",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
