@@ -27,7 +27,7 @@ it.
 From a marketplace that lists it:
 
 ```
-claude plugin marketplace add <owner>/<repo>
+claude plugin marketplace add dmsgn1/keep-warm
 claude plugin install keep-warm@keep-warm
 ```
 
@@ -87,3 +87,7 @@ node --test test/
 The tests prove each guard fires: a wake, a tick that doesn't renew the lease,
 a newer Stop cancelling the old sleeper, a busy session skipped, headless and
 cloud sessions skipped, and parks at arm time and mid-sleep.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
